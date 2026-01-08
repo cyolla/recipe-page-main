@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Mentor | Recipe page</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: hsl(30, 54%, 90%);
+      color: hsl(30, 10%, 34%);
+      line-height: 1.6;
+      padding: 1.5rem;
+    }
+
+    /* ===== CARD ===== */
+    main {
+      background: #fff;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      border-radius: 20px;
+    }
+
+    /* ===== IMAGE ===== */
+    .recipe-img {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ===== HEADINGS ===== */
+    h1 {
+      font-family: 'Young Serif', serif;
+      font-size: 2rem;
+      color: hsl(24, 5%, 18%);
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-family: 'Young Serif', serif;
+      color: hsl(14, 45%, 36%);
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    section {
+      margin-top: 2rem;
+    }
+
+    section:not(:first-of-type) {
+      border-top: 1px solid hsl(30, 18%, 87%);
+      padding-top: 2rem;
+    }
+
+    /* ===== PREPARATION TIME ===== */
+    .prep-time {
+      background-color: hsl(330, 100%, 98%);
+      padding: 1.25rem;
+      border-radius: 12px;
+      margin-top: 1.5rem;
+    }
+
+    .prep-time h2 {
+      color: hsl(332, 51%, 32%);
+      font-size: 1.1rem;
+    }
+
+    /* ===== LISTS ===== */
+    ul, ol {
+      margin-left: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    ul li,
+    ol li {
+      margin-bottom: 0.75rem;
+      padding-left: 0.5rem;
+    }
+
+    ul li::marker {
+      color: hsl(14, 45%, 36%);
+    }
+
+    ol li::marker {
+      color: hsl(14, 45%, 36%);
+      font-weight: 700;
+    }
+
+    li strong {
+      color: hsl(24, 5%, 18%);
+    }
+
+    /* ===== TABLE ===== */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    td {
+      padding: 0.75rem 0;
+    }
+
+    table tr:not(:last-child) td {
+      border-bottom: 1px solid hsl(30, 18%, 87%);
+    }
+
+    td:last-child {
+      font-weight: 700;
+      color: hsl(14, 45%, 36%);
+    }
+
+    /* ===== DESKTOP ===== */
+    @media (min-width: 768px) {
+      body {
+        padding: 4rem 1rem;
+      }
+
+      main {
+        padding: 2.5rem;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+      }
+    }
+
+    /* ===== ATTRIBUTION ===== */
+    .attribution {
+      text-align: center;
+      font-size: 11px;
+      margin-top: 2rem;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+    <img src="./assets/images/image-omelette.jpeg" alt="Omelette" class="recipe-img">
+
+    <h1>Simple Omelette Recipe</h1>
+    <p>
+      An easy and quick dish, perfect for any meal. This classic omelette combines beaten
+      eggs cooked to perfection, optionally filled with your choice of cheese, vegetables,
+      or meats.
+    </p>
+
+    <div class="prep-time">
+      <h2>Preparation time</h2>
+      <ul>
+        <li><strong>Total:</strong> Approximately 10 minutes</li>
+        <li><strong>Preparation:</strong> 5 minutes</li>
+        <li><strong>Cooking:</strong> 5 minutes</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2>Ingredients</h2>
+      <ul>
+        <li>2–3 large eggs</li>
+        <li>Salt, to taste</li>
+        <li>Pepper, to taste</li>
+        <li>1 tablespoon of butter or oil</li>
+        <li>Optional fillings: cheese,diced vegetables, meats,herbs</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Instructions</h2>
+      <ol class="instructions">
+        <li>
+          <strong>Beat the eggs:</strong>
+          In a bowl, beat the eggs with a pinch of salt and pepper until they are
+          well mixed. You can add a tablespoon of water or milk for a fluffier texture.
+        </li>
+        <li>
+          <strong>Heat the pan:</strong>
+          Place a non-stick frying pan over medium heat and add butter or oil.
+        </li>
+        <li>
+          <strong>Cook the omelette:</strong>
+          Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to
+          ensure the eggs evenly coat the surface.
+        </li>
+        <li>
+          <strong>Add fillings (optional):</strong>
+          When the eggs begin to set at the edges but are still slightly runny in the
+          middle, sprinkle your chosen fillings over one half of the omelette.
+        </li>
+        <li>
+          <strong>Fold and serve:</strong>
+          As the omelette continues to cook, carefully lift one edge and fold it over
+          the fillings. Let it cook for another minute, then slide it onto a plate.
+        </li>
+        <li>
+          <strong>Enjoy:</strong>
+          Serve hot, with additional salt and pepper if needed.
+        </li>
+      </ol>
+    </section>
+    
+
+    <section>
+      <h2>Nutrition</h2>
+      <p>The table below shows nutritional values per serving without the additional fillings.</p>
+      <table>
+        <tr><td>Calories</td><td>277kcal</td></tr>
+        <tr><td>Carbs</td><td>0g</td></tr>
+        <tr><td>Protein</td><td>20g</td></tr>
+        <tr><td>Fat</td><td>22g</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io">Frontend Mentor</a>.
+    Coded by <a href="#">Cyolla</a>.
+  </div>
+
+</body>
+</html>
